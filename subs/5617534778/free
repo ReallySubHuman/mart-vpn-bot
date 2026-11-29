@@ -139,35 +139,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "167.233.40.53",
-              "port": 5050,
-              "users": [
-                {
-                  "id": "ad7058a7-cd8c-4aa9-bb9b-18e8d73602c3",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "app.stiga.com",
-            "fingerprint": "firefox",
-            "publicKey": "hgshDDK6SMiUnehNsuzhP5vQA0kDgCfW2LIw1zLft20",
-            "shortId": "3a774e5fbeb5d406",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "200.96.108.108",
               "port": 443,
               "users": [
@@ -191,7 +162,66 @@
             "spiderX": ""
           }
         },
+        "tag": "proxy-4"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "72.56.69.70",
+              "port": 443,
+              "users": [
+                {
+                  "id": "00799b08-1090-4ed3-bec0-0fa26816a703",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/api/v2/stream",
+            "host": "plaksa.bootless.ru"
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "plaksa.bootless.ru"
+          }
+        },
         "tag": "proxy-5"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "72.56.69.70",
+              "port": 443,
+              "users": [
+                {
+                  "id": "00799b08-1090-4ed3-bec0-0fa26816a703",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/api/v2/stream"
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "plaksa.bootless.ru"
+          }
+        },
+        "tag": "proxy-6"
       },
       {
         "protocol": "vless",
@@ -223,35 +253,6 @@
             "serverName": "plaksa.bootless.ru"
           }
         },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "72.56.69.70",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00799b08-1090-4ed3-bec0-0fa26816a703",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/api/v2/stream"
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "plaksa.bootless.ru"
-          }
-        },
         "tag": "proxy-7"
       },
       {
@@ -259,11 +260,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "72.56.69.70",
-              "port": 443,
+              "address": "167.233.40.53",
+              "port": 5050,
               "users": [
                 {
-                  "id": "00799b08-1090-4ed3-bec0-0fa26816a703",
+                  "id": "ad7058a7-cd8c-4aa9-bb9b-18e8d73602c3",
                   "encryption": "none"
                 }
               ]
@@ -271,15 +272,14 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/api/v2/stream",
-            "host": "plaksa.bootless.ru"
-          },
-          "tlsSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "app.stiga.com",
             "fingerprint": "firefox",
-            "serverName": "plaksa.bootless.ru"
+            "publicKey": "hgshDDK6SMiUnehNsuzhP5vQA0kDgCfW2LIw1zLft20",
+            "shortId": "3a774e5fbeb5d406",
+            "spiderX": ""
           }
         },
         "tag": "proxy-8"
@@ -407,6 +407,35 @@
         "settings": {
           "vnext": [
             {
+              "address": "2.26.224.36",
+              "port": 2101,
+              "users": [
+                {
+                  "id": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/y64dg77dnk7xzr5k"
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "ams1.vpsphone.site"
+          }
+        },
+        "tag": "proxy-13"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "5.34.246.24",
               "port": 443,
               "users": [
@@ -429,7 +458,36 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-13"
+        "tag": "proxy-14"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "2.26.224.36",
+              "port": 2098,
+              "users": [
+                {
+                  "id": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/y64dg77dnk7xzr5k"
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "ie1.vpsphones.site"
+          }
+        },
+        "tag": "proxy-15"
       },
       {
         "protocol": "vless",
@@ -459,7 +517,7 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-14"
+        "tag": "proxy-16"
       },
       {
         "protocol": "vless",
@@ -486,7 +544,7 @@
             "serverName": "usr-6b09ce88-api-v3.alcors.net"
           }
         },
-        "tag": "proxy-15"
+        "tag": "proxy-17"
       },
       {
         "protocol": "vless",
@@ -513,7 +571,7 @@
             "serverName": "usr-6b09ce88-api-v3.alcors.net"
           }
         },
-        "tag": "proxy-16"
+        "tag": "proxy-18"
       },
       {
         "protocol": "vless",
@@ -542,7 +600,37 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-17"
+        "tag": "proxy-19"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "201.10.91.236",
+              "port": 443,
+              "users": [
+                {
+                  "id": "018cc321-b683-400c-84df-9f94fc14e44f",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "c3f5cb9e.fi23.h1clayd.shop",
+            "fingerprint": "firefox",
+            "publicKey": "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4",
+            "shortId": "aaf5efcafe9a1b1e",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-20"
       },
       {
         "protocol": "vless",
@@ -572,65 +660,37 @@
             "serverName": "sync.2ml.bid"
           }
         },
-        "tag": "proxy-18"
+        "tag": "proxy-21"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "2.26.224.36",
-              "port": 2101,
+              "address": "45.89.105.218",
+              "port": 443,
               "users": [
                 {
-                  "id": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
-                  "encryption": "none"
+                  "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/y64dg77dnk7xzr5k"
-          },
-          "tlsSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "e293c7t.us3.h1clayd.click",
             "fingerprint": "firefox",
-            "serverName": "ams1.vpsphone.site"
+            "publicKey": "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w",
+            "shortId": "449f801b009f33f4",
+            "spiderX": ""
           }
         },
-        "tag": "proxy-19"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "2.26.224.36",
-              "port": 2098,
-              "users": [
-                {
-                  "id": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/y64dg77dnk7xzr5k"
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "ie1.vpsphones.site"
-          }
-        },
-        "tag": "proxy-20"
+        "tag": "proxy-22"
       },
       {
         "tag": "direct",
