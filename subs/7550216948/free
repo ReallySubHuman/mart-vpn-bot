@@ -47,6 +47,95 @@
         "settings": {
           "vnext": [
             {
+              "address": "45.145.56.134",
+              "port": 443,
+              "users": [
+                {
+                  "id": "58c0d8ca-e32a-4601-be90-793378349d1e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "grpcSettings": {
+            "serviceName": "",
+            "multiMode": false
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "de5.omgcloud.ru"
+          }
+        },
+        "tag": "proxy-1"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "31.76.45.163",
+              "port": 443,
+              "users": [
+                {
+                  "id": "fbc6b9d3-92fe-4937-9e73-5a9a75263a9c",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "dl-cdn.alpinelinux.org",
+            "fingerprint": "firefox",
+            "publicKey": "wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28",
+            "shortId": "",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-2"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "45.145.56.134",
+              "port": 443,
+              "users": [
+                {
+                  "id": "9c26c094-b48e-4be7-9c91-f960daace09a",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "grpcSettings": {
+            "serviceName": "",
+            "multiMode": false
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "de5.omgcloud.ru"
+          }
+        },
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "13.141.36.94",
               "port": 443,
               "users": [
@@ -73,40 +162,37 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-1"
+        "tag": "proxy-4"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "162.216.231.214",
+              "address": "84.201.4.102",
               "port": 443,
               "users": [
                 {
-                  "id": "f579e279-cdff-4175-a92d-350374fc14dc",
-                  "encryption": "none"
+                  "id": "f1dd0092-49c1-4181-892b-cb5c1020c1c8",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "tcp",
           "security": "reality",
-          "xhttpSettings": {
-            "path": "/",
-            "host": "www.worldoftanks.com"
-          },
           "realitySettings": {
-            "serverName": "www.worldoftanks.com",
+            "serverName": "shop-1.appstop.link",
             "fingerprint": "firefox",
-            "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
-            "shortId": "",
+            "publicKey": "kPyoJ_7BRBEQmA_HPHEbCgfF_h--Zr-KzTyfUqg86js",
+            "shortId": "8b5768bd973a3d71",
             "spiderX": ""
           }
         },
-        "tag": "proxy-2"
+        "tag": "proxy-5"
       },
       {
         "protocol": "vless",
@@ -133,105 +219,6 @@
           },
           "realitySettings": {
             "serverName": "rss.worldoftanks.eu",
-            "fingerprint": "firefox",
-            "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
-            "shortId": "",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "162.216.231.214",
-              "port": 443,
-              "users": [
-                {
-                  "id": "7810b1dc-0669-4852-a204-b6e493db9ee1",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "xhttpSettings": {
-            "path": "/",
-            "host": "worldoftanks.asia"
-          },
-          "realitySettings": {
-            "serverName": "worldoftanks.asia",
-            "fingerprint": "firefox",
-            "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
-            "shortId": "",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "162.216.231.214",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d6ff96ab-fe0f-4b1d-b4c3-4dfa8cb1ef13",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "xhttpSettings": {
-            "path": "/",
-            "host": "worldoftanks.com"
-          },
-          "realitySettings": {
-            "serverName": "worldoftanks.com",
-            "fingerprint": "firefox",
-            "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
-            "shortId": "",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "162.216.231.214",
-              "port": 443,
-              "users": [
-                {
-                  "id": "b7cf7b5d-6959-49ef-be31-abf51476eeea",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "xhttpSettings": {
-            "path": "/",
-            "host": "www.worldoftanks.com"
-          },
-          "realitySettings": {
-            "serverName": "www.worldoftanks.com",
             "fingerprint": "firefox",
             "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
             "shortId": "",
@@ -315,7 +302,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "2d03d99f-94f2-40c1-95b6-9e03ad71a1bc",
+                  "id": "b7cf7b5d-6959-49ef-be31-abf51476eeea",
                   "encryption": "none"
                 }
               ]
@@ -327,10 +314,10 @@
           "security": "reality",
           "xhttpSettings": {
             "path": "/",
-            "host": "challenge.worldoftanks.eu"
+            "host": "www.worldoftanks.com"
           },
           "realitySettings": {
-            "serverName": "challenge.worldoftanks.eu",
+            "serverName": "www.worldoftanks.com",
             "fingerprint": "firefox",
             "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
             "shortId": "",
@@ -348,7 +335,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "805e77e5-846d-4f3e-aaa9-82dfd1b0542a",
+                  "id": "f579e279-cdff-4175-a92d-350374fc14dc",
                   "encryption": "none"
                 }
               ]
@@ -360,10 +347,10 @@
           "security": "reality",
           "xhttpSettings": {
             "path": "/",
-            "host": "worldoftanks.com"
+            "host": "www.worldoftanks.com"
           },
           "realitySettings": {
-            "serverName": "worldoftanks.com",
+            "serverName": "www.worldoftanks.com",
             "fingerprint": "firefox",
             "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
             "shortId": "",
@@ -371,6 +358,39 @@
           }
         },
         "tag": "proxy-10"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "162.216.231.214",
+              "port": 443,
+              "users": [
+                {
+                  "id": "7810b1dc-0669-4852-a204-b6e493db9ee1",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/",
+            "host": "worldoftanks.asia"
+          },
+          "realitySettings": {
+            "serverName": "worldoftanks.asia",
+            "fingerprint": "firefox",
+            "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+            "shortId": "",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-11"
       },
       {
         "protocol": "vless",
@@ -403,36 +423,6 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-11"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "201.8.81.33",
-              "port": 443,
-              "users": [
-                {
-                  "id": "fb721937-6284-0006-9cbd-c3ba2cb66b4a",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "edge-ch.mntw.lol",
-            "fingerprint": "chrome",
-            "publicKey": "bMCQT88pRk9CwwCFHQPmk8jQVDQlInGL6DoFjUEypmM",
-            "shortId": "c3f22cfd7ac0ae44",
-            "spiderX": ""
-          }
-        },
         "tag": "proxy-12"
       },
       {
@@ -440,11 +430,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "151.101.193.242",
+              "address": "162.216.231.214",
               "port": 443,
               "users": [
                 {
-                  "id": "ba5a9aff-f007-4c36-b4d5-86c80102981c",
+                  "id": "805e77e5-846d-4f3e-aaa9-82dfd1b0542a",
                   "encryption": "none"
                 }
               ]
@@ -452,17 +442,18 @@
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/ws",
-            "headers": {
-              "Host": "barbered-mattocks.video-streams.org"
-            }
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/",
+            "host": "worldoftanks.com"
           },
-          "tlsSettings": {
+          "realitySettings": {
+            "serverName": "worldoftanks.com",
             "fingerprint": "firefox",
-            "serverName": "barbered-mattocks.video-streams.org"
+            "publicKey": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+            "shortId": "",
+            "spiderX": ""
           }
         },
         "tag": "proxy-13"
@@ -505,7 +496,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "5f7fec97-0286-416a-8b78-1404ec5ba812",
+                  "id": "ba5a9aff-f007-4c36-b4d5-86c80102981c",
                   "encryption": "none"
                 }
               ]
@@ -537,38 +528,6 @@
               "port": 443,
               "users": [
                 {
-                  "id": "4612b62d-3bc7-4a12-9957-eda9797ddee6",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/ws",
-            "headers": {
-              "Host": "barbered-mattocks.video-streams.org"
-            }
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "barbered-mattocks.video-streams.org"
-          }
-        },
-        "tag": "proxy-16"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "151.101.193.242",
-              "port": 443,
-              "users": [
-                {
                   "id": "98483328-76cf-4c1e-bd36-3a57d88727a9",
                   "encryption": "none"
                 }
@@ -590,36 +549,7 @@
             "serverName": "barbered-mattocks.video-streams.org"
           }
         },
-        "tag": "proxy-17"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "151.101.193.242",
-              "port": 443,
-              "users": [
-                {
-                  "id": "4612b62d-3bc7-4a12-9957-eda9797ddee6",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/ws"
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "barbered-mattocks.video-streams.org"
-          }
-        },
-        "tag": "proxy-18"
+        "tag": "proxy-16"
       },
       {
         "tag": "direct",
