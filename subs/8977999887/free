@@ -110,11 +110,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.175.161.102",
-              "port": 443,
+              "address": "144.31.166.216",
+              "port": 8443,
               "users": [
                 {
-                  "id": "7d63243c-983e-44db-a1b8-13dc3fd6f7a2",
+                  "id": "a297506d-7144-40dd-95a8-8f36294ca7ba",
                   "encryption": "none"
                 }
               ]
@@ -122,16 +122,16 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "grpc",
           "security": "reality",
-          "xhttpSettings": {
-            "path": "/qx7m2d",
-            "mode": "stream-up"
+          "grpcSettings": {
+            "serviceName": "api",
+            "multiMode": false
           },
           "realitySettings": {
-            "serverName": "d2.source-open.cc",
+            "serverName": "chatgpt.com",
             "fingerprint": "firefox",
-            "publicKey": "x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA",
+            "publicKey": "P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg",
             "shortId": "",
             "spiderX": ""
           }
@@ -143,27 +143,30 @@
         "settings": {
           "vnext": [
             {
-              "address": "177.1.187.187",
+              "address": "196.240.5.28",
               "port": 443,
               "users": [
                 {
-                  "id": "5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "4a677799-92e2-41bf-88be-b84edfe2820a",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "mcde.67resserv67.info",
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/",
+            "mode": "auto"
+          },
+          "tlsSettings": {
             "fingerprint": "firefox",
-            "publicKey": "4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE",
-            "shortId": "29455a3a790acbd0",
-            "spiderX": ""
+            "serverName": "4a677799.ferrin.uk",
+            "alpn": [
+              "h2"
+            ]
           }
         },
         "tag": "proxy-4"
@@ -206,41 +209,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "gr.federal-usa.com",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "75db95b7-dd27-4360-891c-1c091671e0dc",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/ws",
-            "headers": {
-              "Host": "gr.federal-usa.com"
-            }
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "gr.federal-usa.com",
-            "alpn": [
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "144.31.174.7",
               "port": 2083,
               "users": [
@@ -266,21 +234,41 @@
             ]
           }
         },
-        "tag": "proxy-7"
+        "tag": "proxy-6"
       },
       {
-        "protocol": "shadowsocks",
+        "protocol": "vless",
         "settings": {
-          "servers": [
+          "vnext": [
             {
-              "address": "15.188.83.244",
+              "address": "150.241.72.40",
               "port": 443,
-              "method": "2022-blake3-chacha20-poly1305",
-              "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+              "users": [
+                {
+                  "id": "7d63243c-983e-44db-a1b8-13dc3fd6f7a2",
+                  "encryption": "none"
+                }
+              ]
             }
           ]
         },
-        "tag": "proxy-8"
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/at1",
+            "host": "at1.source-open.cc",
+            "mode": "stream-up"
+          },
+          "realitySettings": {
+            "serverName": "at1.source-open.cc",
+            "fingerprint": "firefox",
+            "publicKey": "3XmnzIhT_mQsyPSZb4hARuxhEsDpj6gY7rD1Hh1BvTw",
+            "shortId": "",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-7"
       },
       {
         "protocol": "vless",
@@ -339,100 +327,7 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-9"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "196.240.5.28",
-              "port": 443,
-              "users": [
-                {
-                  "id": "4a677799-92e2-41bf-88be-b84edfe2820a",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/",
-            "mode": "auto"
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "4a677799.ferrin.uk",
-            "alpn": [
-              "h2"
-            ]
-          }
-        },
-        "tag": "proxy-10"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "194.76.147.247",
-              "port": 443,
-              "users": [
-                {
-                  "id": "bae774e3-6813-41d2-8946-6e708bfa0a47",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "fr-ufo.maxleshax.icu",
-            "fingerprint": "firefox",
-            "publicKey": "bpfkkYZz8a9UYFJbn_YXgBoJL9egwyxHiqznMpXyPT8",
-            "shortId": "71c5a02053cc07ed",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-11"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "189.74.117.2",
-              "port": 443,
-              "users": [
-                {
-                  "id": "bb0ccae4-5aba-47b9-beed-4962754a11c7",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "api.riveatlas.cc",
-            "fingerprint": "firefox",
-            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-            "shortId": "a8",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-12"
+        "tag": "proxy-8"
       },
       {
         "protocol": "vless",
@@ -466,14 +361,74 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-13"
+        "tag": "proxy-9"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "150.241.72.40",
+              "address": "194.76.147.247",
+              "port": 443,
+              "users": [
+                {
+                  "id": "bae774e3-6813-41d2-8946-6e708bfa0a47",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fr-ufo.maxleshax.icu",
+            "fingerprint": "firefox",
+            "publicKey": "bpfkkYZz8a9UYFJbn_YXgBoJL9egwyxHiqznMpXyPT8",
+            "shortId": "71c5a02053cc07ed",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-10"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "189.74.117.2",
+              "port": 443,
+              "users": [
+                {
+                  "id": "bb0ccae4-5aba-47b9-beed-4962754a11c7",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "api.riveatlas.cc",
+            "fingerprint": "firefox",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-11"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "5.175.161.102",
               "port": 443,
               "users": [
                 {
@@ -488,19 +443,18 @@
           "network": "xhttp",
           "security": "reality",
           "xhttpSettings": {
-            "path": "/at1",
-            "host": "at1.source-open.cc",
+            "path": "/qx7m2d",
             "mode": "stream-up"
           },
           "realitySettings": {
-            "serverName": "at1.source-open.cc",
+            "serverName": "d2.source-open.cc",
             "fingerprint": "firefox",
-            "publicKey": "3XmnzIhT_mQsyPSZb4hARuxhEsDpj6gY7rD1Hh1BvTw",
+            "publicKey": "x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA",
             "shortId": "",
             "spiderX": ""
           }
         },
-        "tag": "proxy-14"
+        "tag": "proxy-12"
       },
       {
         "protocol": "vless",
@@ -527,6 +481,66 @@
             "fingerprint": "safari",
             "publicKey": "2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw",
             "shortId": "c0129ed0f372d951",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-13"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "136.148.213.56",
+              "port": 443,
+              "users": [
+                {
+                  "id": "aa6585db-b3fc-471b-9bff-3edbf7d24151",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "e9cc2et.se-p1.hopnode.icu",
+            "fingerprint": "firefox",
+            "publicKey": "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8",
+            "shortId": "a712c20c9ae9fc24",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-14"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "82.40.62.137",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "d7111544-b755-5ee9-9e1e-97faf99bc6a0",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "pl.illusion-vpn.ru",
+            "fingerprint": "firefox",
+            "publicKey": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
+            "shortId": "52c92aac1925af3b",
             "spiderX": ""
           }
         },
@@ -570,69 +584,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "91fa65g.de-p1.hopnode.icu",
-              "port": 443,
-              "users": [
-                {
-                  "id": "ba93203b-4f07-4bd1-a170-6f19d93665bf",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "grpcSettings": {
-            "serviceName": "90732bd0dee6",
-            "multiMode": false
-          },
-          "realitySettings": {
-            "serverName": "91fa65g.de-p1.hopnode.icu",
-            "fingerprint": "firefox",
-            "publicKey": "FOELi4JGyapB-VdrqkHfuhTBVK6sU_zprtlebSy2klo",
-            "shortId": "6b8523f2adffa1ee",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-17"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "136.148.213.56",
-              "port": 443,
-              "users": [
-                {
-                  "id": "aa6585db-b3fc-471b-9bff-3edbf7d24151",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "e9cc2et.se-p1.hopnode.icu",
-            "fingerprint": "firefox",
-            "publicKey": "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8",
-            "shortId": "a712c20c9ae9fc24",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-18"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "189.74.115.13",
               "port": 443,
               "users": [
@@ -656,100 +607,18 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-19"
+        "tag": "proxy-17"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "144.31.166.216",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "a297506d-7144-40dd-95a8-8f36294ca7ba",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "grpcSettings": {
-            "serviceName": "api",
-            "multiMode": false
-          },
-          "realitySettings": {
-            "serverName": "chatgpt.com",
-            "fingerprint": "firefox",
-            "publicKey": "P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg",
-            "shortId": "",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-20"
-      },
-      {
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "78.46.244.208",
-              "port": 301,
-              "method": "chacha20-ietf-poly1305",
-              "password": "bhgNveLrmaJqsLGNHQhFHw"
-            }
-          ]
-        },
-        "tag": "proxy-21"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.254.19.121",
+              "address": "2.27.26.145",
               "port": 443,
               "users": [
                 {
-                  "id": "75db95b7-dd27-4360-891c-1c091671e0dc",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "grpcSettings": {
-            "serviceName": "grpc",
-            "multiMode": false,
-            "authority": "polyartwo.speedload.ru"
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "polyartwo.speedload.ru",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-22"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "138.124.125.193",
-              "port": 10444,
-              "users": [
-                {
-                  "id": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
+                  "id": "cdfec011-66ee-4b1e-ace6-c8a73eced29b",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -761,50 +630,25 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "ads.x5.ru",
+            "serverName": "aq-1.global-cdn.org",
             "fingerprint": "firefox",
-            "publicKey": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-            "shortId": "8debcf36f1cc69ff",
+            "publicKey": "HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8",
+            "shortId": "90f9d05bf95cb335",
             "spiderX": ""
           }
         },
-        "tag": "proxy-23"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "2.27.27.235",
-              "port": 7443,
-              "password": "UWDuYY9ofVL7TTwVNCsLvBVdVLecD7UA"
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "ice.speedload.online",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-24"
+        "tag": "proxy-18"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "37.143.15.49",
+              "address": "188.72.112.2",
               "port": 443,
               "users": [
                 {
-                  "id": "75db95b7-dd27-4360-891c-1c091671e0dc",
+                  "id": "0bcc152b-de85-42f4-9f83-0fe040c12c40",
                   "encryption": "none"
                 }
               ]
@@ -812,148 +656,51 @@
           ]
         },
         "streamSettings": {
-          "network": "grpc",
+          "network": "xhttp",
           "security": "tls",
-          "grpcSettings": {
-            "serviceName": "grpc",
-            "multiMode": false,
-            "authority": "node107.rushtaxi.ru"
+          "xhttpSettings": {
+            "path": "/api/v2/sync/",
+            "host": "cdnvideo.aivideoconverter.store",
+            "mode": "packet-up",
+            "extra": {
+              "xmux": {
+                "cMaxReuseTimes": 0,
+                "maxConcurrency": "16-32",
+                "maxConnections": 0,
+                "hMaxRequestTimes": "600-900",
+                "hMaxReusableSecs": "1800-3000"
+              },
+              "seqKey": "chunk",
+              "sessionKey": "X-Request-SID",
+              "xPaddingKey": "v",
+              "seqPlacement": "query",
+              "sessionIDKey": "X-Request-SID",
+              "xPaddingBytes": "100-300",
+              "sessionIDTable": "Base62",
+              "xPaddingHeader": "X-Padding",
+              "xPaddingMethod": "tokenish",
+              "sessionIDLength": "22-32",
+              "sessionIdFormat": "random-base62",
+              "sessionPlacement": "header",
+              "uplinkHTTPMethod": "GET",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "query",
+              "scMaxEachPostBytes": "7000-8000",
+              "sessionIDPlacement": "header",
+              "uplinkDataPlacement": "header",
+              "scMinPostsIntervalMs": "10-20"
+            }
           },
           "tlsSettings": {
             "fingerprint": "firefox",
-            "serverName": "node107.rushtaxi.ru",
+            "serverName": "cdnvideo.aivideoconverter.store",
             "alpn": [
               "h2",
               "http/1.1"
             ]
           }
         },
-        "tag": "proxy-25"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "37.143.15.213",
-              "port": 443,
-              "users": [
-                {
-                  "id": "75db95b7-dd27-4360-891c-1c091671e0dc",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "tls",
-          "grpcSettings": {
-            "serviceName": "grpc",
-            "multiMode": false,
-            "authority": "node107.rushtaxi.ru"
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "node107.rushtaxi.ru",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-26"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "81.177.219.15",
-              "port": 443,
-              "users": [
-                {
-                  "id": "51f3f5b5-f7bd-0001-bc10-c19e1a311962",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "nrevoozbupcondsrbc.fcloudservices.site",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-27"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "81.177.219.15",
-              "port": 443,
-              "users": [
-                {
-                  "id": "c89ac702-03d9-0001-9402-d22f14201d33",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "nrevoozbupcondsrbc.fcloudservices.site",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-28"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "81.177.219.12",
-              "port": 443,
-              "users": [
-                {
-                  "id": "19e288a9-8f27-0001-a993-779f15d7d969",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "vbfuaqixlbmcqehdmk.fcloudservices.site",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-29"
+        "tag": "proxy-19"
       },
       {
         "protocol": "vless",
@@ -983,7 +730,7 @@
             ]
           }
         },
-        "tag": "proxy-30"
+        "tag": "proxy-20"
       },
       {
         "protocol": "vless",
@@ -1007,13 +754,43 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "sru2.hat.onl",
-            "fingerprint": "chrome",
+            "fingerprint": "firefox",
             "publicKey": "7DA8zRXZRlBGSTVghg3IaWVQG77KNbdr0fixw7HnFG0",
             "shortId": "31aed963a07b895b",
             "spiderX": ""
           }
         },
-        "tag": "proxy-31"
+        "tag": "proxy-21"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "81.177.219.15",
+              "port": 443,
+              "users": [
+                {
+                  "id": "c89ac702-03d9-0001-9402-d22f14201d33",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "nrevoozbupcondsrbc.fcloudservices.site",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          }
+        },
+        "tag": "proxy-22"
       },
       {
         "protocol": "vless",
@@ -1024,7 +801,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "dac99765-0854-0001-84ea-f6422f19d592",
+                  "id": "19e288a9-8f27-0001-a993-779f15d7d969",
                   "encryption": "none"
                 }
               ]
@@ -1043,90 +820,7 @@
             ]
           }
         },
-        "tag": "proxy-32"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "2.27.27.198",
-              "port": 7443,
-              "password": "UWDuYY9ofVL7TTwVNCsLvBVdVLecD7UA"
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "norw.speedload.online",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-33"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "160.5.218.12",
-              "port": 2443,
-              "users": [
-                {
-                  "id": "bae774e3-6813-41d2-8946-6e708bfa0a47",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "xhttpSettings": {
-            "path": "/connect/30874eced62ede62",
-            "mode": "auto"
-          },
-          "realitySettings": {
-            "serverName": "m2.mincreaft.com",
-            "fingerprint": "firefox",
-            "publicKey": "CyYVfyGKVDNDlRvXNYS_vzzT_DBOqrQllOaPXmNWMgI",
-            "shortId": "0cadd9592aeca56b",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-34"
-      },
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "fio.federal-usa.com",
-              "port": 7443,
-              "password": "UWDuYY9ofVL7TTwVNCsLvBVdVLecD7UA"
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "randomized",
-            "serverName": "fio.federal-usa.com",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-35"
+        "tag": "proxy-23"
       },
       {
         "protocol": "vless",
@@ -1150,24 +844,24 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "sru2.hat.onl",
-            "fingerprint": "firefox",
+            "fingerprint": "chrome",
             "publicKey": "7DA8zRXZRlBGSTVghg3IaWVQG77KNbdr0fixw7HnFG0",
             "shortId": "31aed963a07b895b",
             "spiderX": ""
           }
         },
-        "tag": "proxy-36"
+        "tag": "proxy-24"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "212.193.162.88",
-              "port": 9448,
+              "address": "81.177.219.15",
+              "port": 443,
               "users": [
                 {
-                  "id": "e619af60-043e-4636-878e-0add35e36791",
+                  "id": "51f3f5b5-f7bd-0001-bc10-c19e1a311962",
                   "encryption": "none"
                 }
               ]
@@ -1175,21 +869,18 @@
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "grpcSettings": {
-            "serviceName": "sxlv9448",
-            "multiMode": false
-          },
-          "realitySettings": {
-            "serverName": "dzen.ru",
-            "fingerprint": "firefox",
-            "publicKey": "FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik",
-            "shortId": "7062de7476118c96",
-            "spiderX": "/"
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "nrevoozbupcondsrbc.fcloudservices.site",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
           }
         },
-        "tag": "proxy-37"
+        "tag": "proxy-25"
       },
       {
         "protocol": "vless",
@@ -1219,7 +910,37 @@
             ]
           }
         },
-        "tag": "proxy-38"
+        "tag": "proxy-26"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "138.124.125.193",
+              "port": 10444,
+              "users": [
+                {
+                  "id": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "ads.x5.ru",
+            "fingerprint": "firefox",
+            "publicKey": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
+            "shortId": "8debcf36f1cc69ff",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-27"
       },
       {
         "protocol": "vless",
@@ -1256,48 +977,18 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-39"
+        "tag": "proxy-28"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "81.177.219.15",
-              "port": 443,
+              "address": "155.212.145.89",
+              "port": 2052,
               "users": [
                 {
-                  "id": "b22e73ea-6370-0001-89bf-42aa171a7259",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "nrevoozbupcondsrbc.fcloudservices.site",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-40"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "est1.baterium.space",
-              "port": 443,
-              "users": [
-                {
-                  "id": "7d63243c-983e-44db-a1b8-13dc3fd6f7a2",
+                  "id": "4e72fa59-c7ba-4616-bd4a-8699f113d52b",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -1309,14 +1000,14 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "est1.baterium.space",
-            "fingerprint": "firefox",
-            "publicKey": "Nfz0yoU5KHGxYYFSVo-ifH-a562loRTdzAcBdnxgrgs",
-            "shortId": "",
-            "spiderX": "/"
+            "serverName": "tee1.hat.onl",
+            "fingerprint": "qq",
+            "publicKey": "8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM",
+            "shortId": "ce680883ad484149",
+            "spiderX": ""
           }
         },
-        "tag": "proxy-41"
+        "tag": "proxy-29"
       },
       {
         "protocol": "vless",
@@ -1349,7 +1040,37 @@
             "spiderX": "/"
           }
         },
-        "tag": "proxy-42"
+        "tag": "proxy-30"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "81.177.219.15",
+              "port": 443,
+              "users": [
+                {
+                  "id": "b22e73ea-6370-0001-89bf-42aa171a7259",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "nrevoozbupcondsrbc.fcloudservices.site",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          }
+        },
+        "tag": "proxy-31"
       },
       {
         "protocol": "vless",
@@ -1379,7 +1100,65 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-43"
+        "tag": "proxy-32"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "176.123.162.45",
+              "port": 443,
+              "users": [
+                {
+                  "id": "72727c25-1f7f-48c4-a5a0-03efd4de7643",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "nlvinca.verasec.space",
+            "fingerprint": "firefox",
+            "publicKey": "oGzMFdMoOFVbObkLIK50IuIa_GkUXHsQJM9f5PeH9lE",
+            "shortId": "3879dc60b51e5b8c",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-33"
+      },
+      {
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "102.37.156.224",
+              "port": 443,
+              "method": "chacha20-ietf-poly1305",
+              "password": "aduB9HGxQHjA2SBMRjkHX6"
+            }
+          ]
+        },
+        "tag": "proxy-34"
+      },
+      {
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "102.133.165.160",
+              "port": 16233,
+              "method": "chacha20-ietf-poly1305",
+              "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
+            }
+          ]
+        },
+        "tag": "proxy-35"
       },
       {
         "protocol": "vless",
@@ -1409,18 +1188,18 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-44"
+        "tag": "proxy-36"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "212.193.162.88",
-              "port": 9449,
+              "address": "83.141.79.213",
+              "port": 443,
               "users": [
                 {
-                  "id": "e619af60-043e-4636-878e-0add35e36791",
+                  "id": "02760a90-7bd9-428f-8232-e2f470a776e5",
                   "encryption": "none"
                 }
               ]
@@ -1431,48 +1210,19 @@
           "network": "xhttp",
           "security": "reality",
           "xhttpSettings": {
-            "path": "/api/v3/lv",
-            "mode": "auto"
+            "path": "/xmpp-websocket/",
+            "host": "jitsi.cfdatasync.ru",
+            "mode": "packet-up"
           },
           "realitySettings": {
-            "serverName": "dzen.ru",
+            "serverName": "jitsi.cfdatasync.ru",
             "fingerprint": "firefox",
-            "publicKey": "FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik",
-            "shortId": "7062de7476118c96",
-            "spiderX": "/"
-          }
-        },
-        "tag": "proxy-45"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "136.234.8.126",
-              "port": 443,
-              "users": [
-                {
-                  "id": "abe37ee0-18af-4749-baad-755173446ed6",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "tr.festroku.online",
-            "fingerprint": "firefox",
-            "publicKey": "0e6V5pgdfFkoQLF5UUCOpEczJgHP_m0Pv1gnHYysq24",
-            "shortId": "1b2553f944d5e4d1",
+            "publicKey": "mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c",
+            "shortId": "84049cca0dcba66b",
             "spiderX": ""
           }
         },
-        "tag": "proxy-46"
+        "tag": "proxy-37"
       },
       {
         "protocol": "vless",
@@ -1507,50 +1257,18 @@
             ]
           }
         },
-        "tag": "proxy-47"
+        "tag": "proxy-38"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "185.86.147.158",
+              "address": "176.108.247.141",
               "port": 443,
               "users": [
                 {
-                  "id": "33a468c0-c006-4d27-a720-3e8a4b529040",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/rgws?x=pl2"
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "portal.rerowros.ru",
-            "alpn": [
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-48"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "212.193.162.88",
-              "port": 9447,
-              "users": [
-                {
-                  "id": "e619af60-043e-4636-878e-0add35e36791",
+                  "id": "72727c25-1f7f-48c4-a5a0-03efd4de7643",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -1562,44 +1280,14 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "dzen.ru",
+            "serverName": "nlvinca.verasec.space",
             "fingerprint": "firefox",
-            "publicKey": "FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik",
-            "shortId": "7062de7476118c96",
-            "spiderX": "/"
-          }
-        },
-        "tag": "proxy-49"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "196.196.148.216",
-              "port": 443,
-              "users": [
-                {
-                  "id": "6b6348fa-990e-4911-ae5d-69e8341ab831",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "bc72c3t.se4.safetunn.shop",
-            "fingerprint": "firefox",
-            "publicKey": "Q13D5Wu8z-5uryBHm5p2O2GgxqP8w5vfRYFNGHiIE2M",
-            "shortId": "edb9c544a2540c02",
+            "publicKey": "oGzMFdMoOFVbObkLIK50IuIa_GkUXHsQJM9f5PeH9lE",
+            "shortId": "3879dc60b51e5b8c",
             "spiderX": ""
           }
         },
-        "tag": "proxy-50"
+        "tag": "proxy-39"
       },
       {
         "tag": "direct",
