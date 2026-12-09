@@ -507,36 +507,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "196.240.125.236",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "4a677799-92e2-41bf-88be-b84edfe2820a",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "api-v1-6b182f95.sirius.com.de",
-            "alpn": [
-              "h2"
-            ]
-          }
-        },
-        "tag": "proxy-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "196.240.125.237",
               "port": 8443,
               "users": [
@@ -558,6 +528,32 @@
             "alpn": [
               "h2"
             ]
+          }
+        },
+        "tag": "proxy-1"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "81.163.22.114",
+              "port": 443,
+              "users": [
+                {
+                  "id": "00000000-0000-0001-0000-000000000000",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
           }
         },
         "tag": "proxy-2"
@@ -601,37 +597,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "85.193.89.83",
-              "port": 443,
-              "users": [
-                {
-                  "id": "5ddab364-9a35-4041-9c3f-2cb577a2778f",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "de3.zipmarine.pro",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "95.129.236.149",
               "port": 443,
               "users": [
@@ -657,67 +622,7 @@
             ]
           }
         },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "82.202.180.133",
-              "port": 443,
-              "users": [
-                {
-                  "id": "ada7e824-5efe-46f9-bbe9-0568f7798800",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "smart-api02.burevestnik.io",
-            "fingerprint": "ios",
-            "publicKey": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
-            "shortId": "",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "82.202.180.133",
-              "port": 443,
-              "users": [
-                {
-                  "id": "ada7e824-5efe-46f9-bbe9-0568f7798800",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "smart-api02.burevestnik.io",
-            "fingerprint": "chrome",
-            "publicKey": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
-            "shortId": "",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-7"
+        "tag": "proxy-4"
       },
       {
         "tag": "direct",
