@@ -507,11 +507,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "brookhaven.moltex.click",
+              "address": "95.129.236.76",
               "port": 443,
               "users": [
                 {
-                  "id": "6b45f166-225a-4b96-8d6b-a33fcabfb54f",
+                  "id": "63789d1d-c713-4a25-8264-e0c8d8aa95e7",
                   "encryption": "none"
                 }
               ]
@@ -519,19 +519,55 @@
           ]
         },
         "streamSettings": {
-          "network": "grpc",
+          "network": "xhttp",
           "security": "tls",
-          "grpcSettings": {
-            "serviceName": "glush.wifi.v1",
-            "multiMode": false,
-            "authority": "brookhaven.moltex.click"
+          "xhttpSettings": {
+            "path": "/api/v2/data/sfgi9bfo/",
+            "host": "data.gitpacket.pro",
+            "mode": "packet-up",
+            "extra": {
+              "host": "",
+              "path": "",
+              "mode": "packet-up",
+              "headers": null,
+              "xPaddingBytes": "100-1000",
+              "xPaddingObfsMode": true,
+              "xPaddingKey": "xss",
+              "xPaddingHeader": "api_v1",
+              "xPaddingPlacement": "query",
+              "xPaddingMethod": "tokenish",
+              "uplinkHTTPMethod": "GET",
+              "sessionIDPlacement": "query",
+              "sessionIDKey": "auth",
+              "sessionIDTable": "alphabet",
+              "sessionIDLength": "20",
+              "seqPlacement": "query",
+              "seqKey": "id",
+              "uplinkDataPlacement": "body",
+              "uplinkDataKey": "X-Ver",
+              "uplinkChunkSize": "0",
+              "noGRPCHeader": false,
+              "noSSEHeader": true,
+              "scMaxEachPostBytes": "0",
+              "scMinPostsIntervalMs": "0",
+              "scMaxBufferedPosts": 0,
+              "scStreamUpServerSecs": "20-80",
+              "serverMaxHeaderBytes": 0,
+              "xmux": {
+                "maxConcurrency": "8-32",
+                "maxConnections": "0",
+                "cMaxReuseTimes": "36-96",
+                "hMaxRequestTimes": "320-640",
+                "hMaxReusableSecs": "720-1800",
+                "hKeepAlivePeriod": 0
+              },
+              "downloadSettings": null,
+              "extra": null
+            }
           },
           "tlsSettings": {
             "fingerprint": "firefox",
-            "serverName": "brookhaven.moltex.click",
-            "alpn": [
-              "h2"
-            ]
+            "serverName": "data.gitpacket.pro"
           }
         },
         "tag": "proxy-1"
@@ -541,37 +577,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "81.163.22.114",
-              "port": 443,
+              "address": "5.129.252.226",
+              "port": 5443,
               "users": [
                 {
-                  "id": "00000000-0000-0001-0000-000000000000",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
-          }
-        },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "81.177.220.97",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "9acefc01-f649-42f8-a09e-9d62414f140b",
+                  "id": "06285b43-b428-4512-9e49-715154406d4a",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -583,46 +593,14 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "s3.storage.selcloud.ru",
-            "fingerprint": "ios",
-            "publicKey": "XRhDQ9GSGfSQ_A_c8eIwgVmCu78XUHq49f3xbpvB2Xc",
-            "shortId": "5ae2728a338a03ce",
+            "serverName": "anycast-download.msemse.ru",
+            "fingerprint": "firefox",
+            "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
+            "shortId": "089727d3",
             "spiderX": ""
           }
         },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "45.92.143.22",
-              "port": 443,
-              "users": [
-                {
-                  "id": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "xhttpSettings": {
-            "path": "/405a9161442e"
-          },
-          "realitySettings": {
-            "serverName": "878a3bx.pl17.hopnode.icu",
-            "fingerprint": "chrome",
-            "publicKey": "_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U",
-            "shortId": "5f848932f8ec5dcd",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-4"
+        "tag": "proxy-2"
       },
       {
         "tag": "direct",
