@@ -507,81 +507,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "95.129.236.76",
+              "address": "72.56.237.218",
               "port": 443,
               "users": [
                 {
-                  "id": "63789d1d-c713-4a25-8264-e0c8d8aa95e7",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/api/v2/data/sfgi9bfo/",
-            "host": "data.gitpacket.pro",
-            "mode": "packet-up",
-            "extra": {
-              "host": "",
-              "path": "",
-              "mode": "packet-up",
-              "headers": null,
-              "xPaddingBytes": "100-1000",
-              "xPaddingObfsMode": true,
-              "xPaddingKey": "xss",
-              "xPaddingHeader": "api_v1",
-              "xPaddingPlacement": "query",
-              "xPaddingMethod": "tokenish",
-              "uplinkHTTPMethod": "GET",
-              "sessionIDPlacement": "query",
-              "sessionIDKey": "auth",
-              "sessionIDTable": "alphabet",
-              "sessionIDLength": "20",
-              "seqPlacement": "query",
-              "seqKey": "id",
-              "uplinkDataPlacement": "body",
-              "uplinkDataKey": "X-Ver",
-              "uplinkChunkSize": "0",
-              "noGRPCHeader": false,
-              "noSSEHeader": true,
-              "scMaxEachPostBytes": "0",
-              "scMinPostsIntervalMs": "0",
-              "scMaxBufferedPosts": 0,
-              "scStreamUpServerSecs": "20-80",
-              "serverMaxHeaderBytes": 0,
-              "xmux": {
-                "maxConcurrency": "8-32",
-                "maxConnections": "0",
-                "cMaxReuseTimes": "36-96",
-                "hMaxRequestTimes": "320-640",
-                "hMaxReusableSecs": "720-1800",
-                "hKeepAlivePeriod": 0
-              },
-              "downloadSettings": null,
-              "extra": null
-            }
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "data.gitpacket.pro"
-          }
-        },
-        "tag": "proxy-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "5.129.252.226",
-              "port": 5443,
-              "users": [
-                {
-                  "id": "06285b43-b428-4512-9e49-715154406d4a",
+                  "id": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -593,14 +523,81 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "anycast-download.msemse.ru",
+            "serverName": "unlockvpn.online",
             "fingerprint": "firefox",
-            "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-            "shortId": "089727d3",
+            "publicKey": "0tpu5Zb4rIJ9i2kIYhvbdvbTH5iSWN--YTAMEEqDuSc",
+            "shortId": "1da13f03d6fd4ef3",
             "spiderX": ""
           }
         },
+        "tag": "proxy-1"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "95.129.236.149",
+              "port": 443,
+              "users": [
+                {
+                  "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "wsSettings": {
+            "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "d.nehtar.ru",
+            "alpn": [
+              "http/1.1"
+            ]
+          }
+        },
         "tag": "proxy-2"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "185.86.147.158",
+              "port": 443,
+              "users": [
+                {
+                  "id": "c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "wsSettings": {
+            "path": "/rgws?x=varris2",
+            "headers": {
+              "Host": "portal.rerowros.ru"
+            }
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "portal.rerowros.ru",
+            "alpn": [
+              "http/1.1"
+            ]
+          }
+        },
+        "tag": "proxy-3"
       },
       {
         "tag": "direct",
