@@ -507,11 +507,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "nl-next.mediastvor.cc",
+              "address": "178.170.177.238",
               "port": 443,
               "users": [
                 {
-                  "id": "842a03da-7419-4074-811b-af7949543b86",
+                  "id": "f74514f6-6e00-4952-8e31-b6a619f1900f",
                   "encryption": "none"
                 }
               ]
@@ -519,18 +519,20 @@
           ]
         },
         "streamSettings": {
-          "network": "grpc",
+          "network": "xhttp",
           "security": "tls",
-          "grpcSettings": {
-            "serviceName": "3e99d50d5740985d",
-            "multiMode": false,
-            "authority": "nl-next.mediastvor.cc"
+          "xhttpSettings": {
+            "path": "/",
+            "host": "mama542.baklajann.ru",
+            "mode": "auto"
           },
           "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "delta.brumatlas.cc",
+            "fingerprint": "chrome",
+            "serverName": "mama542.baklajann.ru",
             "alpn": [
-              "h2"
+              "h3",
+              "h2",
+              "http/1.1"
             ]
           }
         },
@@ -541,13 +543,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "api.setevoypriliv.cc",
+              "address": "81.163.22.114",
               "port": 443,
               "users": [
                 {
-                  "id": "842a03da-7419-4074-811b-af7949543b86",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "00000000-0000-0001-0000-000000000000",
+                  "encryption": "none"
                 }
               ]
             }
@@ -555,13 +556,10 @@
         },
         "streamSettings": {
           "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "api.lindenfluss.top",
-            "fingerprint": "safari",
-            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-            "shortId": "a8",
-            "spiderX": ""
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
           }
         },
         "tag": "proxy-2"
@@ -571,11 +569,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "brookhaven.moltex.click",
+              "address": "95.129.236.149",
               "port": 443,
               "users": [
                 {
-                  "id": "acf95361-1d73-42dc-bf65-bac398b30a2a",
+                  "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
                   "encryption": "none"
                 }
               ]
@@ -583,19 +581,17 @@
           ]
         },
         "streamSettings": {
-          "network": "grpc",
+          "network": "ws",
           "security": "tls",
-          "grpcSettings": {
-            "serviceName": "glush.wifi.v1",
-            "multiMode": false,
-            "authority": "brookhaven.moltex.click"
+          "wsSettings": {
+            "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+            "headers": {
+              "Host": "d.nehtar.ru"
+            }
           },
           "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "brookhaven.moltex.click",
-            "alpn": [
-              "h2"
-            ]
+            "fingerprint": "chrome",
+            "serverName": "d.nehtar.ru"
           }
         },
         "tag": "proxy-3"
@@ -605,11 +601,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.128.131.4",
+              "address": "72.56.41.129",
               "port": 443,
               "users": [
                 {
-                  "id": "0e5cff83-4bda-4167-a6a0-d825f8c1a6c0",
+                  "id": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -621,11 +617,11 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "api.ashfieldatlas.top",
+            "serverName": "usa4.nfnpx.online",
             "fingerprint": "firefox",
-            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-            "shortId": "a8",
-            "spiderX": ""
+            "publicKey": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
+            "shortId": "c47eebaddf019503",
+            "spiderX": "/"
           }
         },
         "tag": "proxy-4"
