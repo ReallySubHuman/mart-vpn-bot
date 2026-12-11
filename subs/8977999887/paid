@@ -507,32 +507,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "81.163.22.114",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00000000-0000-0001-0000-000000000000",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
-          }
-        },
-        "tag": "proxy-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "80.66.79.158",
               "port": 443,
               "users": [
@@ -555,37 +529,40 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-2"
+        "tag": "proxy-1"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "185.229.9.177",
-              "port": 49094,
+              "address": "marigold.gerqix.online",
+              "port": 443,
               "users": [
                 {
-                  "id": "c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "acf95361-1d73-42dc-bf65-bac398b30a2a",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cdn102.lowriderclub.fans",
+          "network": "grpc",
+          "security": "tls",
+          "grpcSettings": {
+            "serviceName": "glush.de5.v1",
+            "multiMode": false
+          },
+          "tlsSettings": {
             "fingerprint": "firefox",
-            "publicKey": "Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg",
-            "shortId": "c95f",
-            "spiderX": ""
+            "serverName": "marigold.gerqix.online",
+            "alpn": [
+              "h2"
+            ]
           }
         },
-        "tag": "proxy-3"
+        "tag": "proxy-2"
       },
       {
         "protocol": "vless",
@@ -615,6 +592,36 @@
           "tlsSettings": {
             "fingerprint": "chrome",
             "serverName": "d.nehtar.ru"
+          }
+        },
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "155.212.145.107",
+              "port": 28565,
+              "users": [
+                {
+                  "id": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "kz.chick-team.ru",
+            "fingerprint": "firefox",
+            "publicKey": "93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM",
+            "shortId": "f9f1d5f7fa9ce307",
+            "spiderX": ""
           }
         },
         "tag": "proxy-4"
