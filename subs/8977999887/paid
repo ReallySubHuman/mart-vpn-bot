@@ -507,11 +507,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "marigold.gerqix.online",
+              "address": "81.163.22.114",
               "port": 443,
               "users": [
                 {
-                  "id": "48289373-b721-437e-88bf-643d4ba37d5f",
+                  "id": "00000000-0000-0001-0000-000000000000",
                   "encryption": "none"
                 }
               ]
@@ -519,18 +519,11 @@
           ]
         },
         "streamSettings": {
-          "network": "grpc",
+          "network": "tcp",
           "security": "tls",
-          "grpcSettings": {
-            "serviceName": "glush.de5.v1",
-            "multiMode": false
-          },
           "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "marigold.gerqix.online",
-            "alpn": [
-              "h2"
-            ]
+            "fingerprint": "chrome",
+            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
           }
         },
         "tag": "proxy-1"
@@ -540,74 +533,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "109.73.196.185",
-              "port": 12443,
-              "users": [
-                {
-                  "id": "466d60be-9e47-471f-b55d-584d26bbb7a3",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "xhttpSettings": {
-            "path": "/",
-            "mode": "auto"
-          },
-          "realitySettings": {
-            "serverName": "ligastavok.ru",
-            "fingerprint": "chrome",
-            "publicKey": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
-            "shortId": "f28145401b4f633a",
-            "spiderX": "/"
-          }
-        },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "81.163.21.33",
-              "port": 9443,
-              "users": [
-                {
-                  "id": "34c54270-9f99-4b87-9a84-6967430ea396",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "wf9.sondore.com",
-            "fingerprint": "edge",
-            "publicKey": "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY",
-            "shortId": "911debda80e7b51b",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "80.66.79.158",
+              "address": "168.113.137.79",
               "port": 443,
               "users": [
                 {
-                  "id": "70dbe40d-1974-49ab-a293-cf6063298321",
+                  "id": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
                   "encryption": "none"
                 }
               ]
@@ -615,17 +545,23 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "90ac46t.msk1.safetunn.shop",
-            "fingerprint": "firefox",
-            "publicKey": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
-            "shortId": "ec25ece1e3a2ca63",
-            "spiderX": ""
+          "network": "ws",
+          "security": "tls",
+          "wsSettings": {
+            "path": "/api/ridge/r79-nl",
+            "headers": {
+              "Host": "ridge79.nookandladle.xyz"
+            }
+          },
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "ridge79.nookandladle.xyz",
+            "alpn": [
+              "http/1.1"
+            ]
           }
         },
-        "tag": "proxy-4"
+        "tag": "proxy-2"
       },
       {
         "tag": "direct",
