@@ -139,29 +139,15 @@
         "tag": "proxy-3"
       },
       {
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "185.125.100.126",
-              "port": 1080,
-              "method": "chacha20-ietf-poly1305",
-              "password": "PYh7YMS5cQkF-p325htsZipVL7UWCI6E"
-            }
-          ]
-        },
-        "tag": "proxy-4"
-      },
-      {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "177.202.118.140",
-              "port": 3172,
+              "address": "50.7.125.75",
+              "port": 443,
               "users": [
                 {
-                  "id": "639beca6-8b7c-4f26-b0ea-b06148eec3ce",
+                  "id": "21515aa4-9c17-48d3-8395-3f3ccecc5900",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -173,12 +159,26 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "al3-gi6kb.vpvr4ib84nuv6hdkt.ru",
-            "fingerprint": "firefox",
-            "publicKey": "jK9K1gRsH3DPl3wmK8NAgK3TISAXwncP1LwKhFBT6l0",
-            "shortId": "13c76b2a42d85343",
+            "serverName": "pp.reservps.health",
+            "fingerprint": "edge",
+            "publicKey": "WTEy3Pb4Y5Uv5HOfuWxM1x-Gc5GTC73yGd9W8R_Ullw",
+            "shortId": "675d6743e35e0ee1",
             "spiderX": ""
           }
+        },
+        "tag": "proxy-4"
+      },
+      {
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "185.125.100.126",
+              "port": 1080,
+              "method": "chacha20-ietf-poly1305",
+              "password": "PYh7YMS5cQkF-p325htsZipVL7UWCI6E"
+            }
+          ]
         },
         "tag": "proxy-5"
       },
@@ -217,11 +217,71 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.155.4.10",
+              "address": "50.7.169.22",
               "port": 443,
               "users": [
                 {
-                  "id": "cf414604-01d5-4c47-baa2-ef4887619e1d",
+                  "id": "a7e4e1fe-63d3-4d8f-b8d5-7e2e1eada307",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "here.reservps.fit",
+            "fingerprint": "edge",
+            "publicKey": "w8kuWYOwOsMCIHUMTe260xsUUI529pbqXFTJF8kajng",
+            "shortId": "f57383834055e1dd",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-7"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "50.7.37.187",
+              "port": 443,
+              "users": [
+                {
+                  "id": "595d4958-bd60-4311-aa8c-9c5418e14662",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "atddc.net",
+            "fingerprint": "edge",
+            "publicKey": "kDJXh35MzDzGhgoU1xAs9xlhEv4lNjurGiqmkmp5TQQ",
+            "shortId": "30ec4b90cab66335",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-8"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "178.160.229.121",
+              "port": 443,
+              "users": [
+                {
+                  "id": "595d4958-bd60-4311-aa8c-9c5418e14662",
                   "encryption": "none"
                 }
               ]
@@ -230,47 +290,18 @@
         },
         "streamSettings": {
           "network": "xhttp",
-          "security": "tls",
+          "security": "reality",
           "xhttpSettings": {
-            "path": "/api",
-            "host": "d4958.cdn-clients.arviol.com",
+            "path": "/api/v1/tiles",
             "mode": "packet-up"
           },
-          "tlsSettings": {
+          "realitySettings": {
+            "serverName": "base.reservps.live",
             "fingerprint": "firefox",
-            "serverName": "d4958.cdn-clients.arviol.com",
-            "alpn": [
-              "h2"
-            ]
+            "publicKey": "1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0",
+            "shortId": "a7df9e0cde3e1d79",
+            "spiderX": ""
           }
-        },
-        "tag": "proxy-7"
-      },
-      {
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "102.133.165.160",
-              "port": 16233,
-              "method": "chacha20-ietf-poly1305",
-              "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
-            }
-          ]
-        },
-        "tag": "proxy-8"
-      },
-      {
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "102.37.156.224",
-              "port": 443,
-              "method": "chacha20-ietf-poly1305",
-              "password": "aduB9HGxQHjA2SBMRjkHX6"
-            }
-          ]
         },
         "tag": "proxy-9"
       },
