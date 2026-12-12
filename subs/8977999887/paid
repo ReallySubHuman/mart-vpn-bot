@@ -543,6 +543,36 @@
         "settings": {
           "vnext": [
             {
+              "address": "api.mediaroshcha.cc",
+              "port": 443,
+              "users": [
+                {
+                  "id": "e3479100-6bd4-4942-bb66-44b131649199",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "api.donaupfad.top",
+            "fingerprint": "firefox",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-2"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "81.163.22.114",
               "port": 443,
               "users": [
@@ -562,53 +592,6 @@
             "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
           }
         },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "83.217.200.100",
-              "port": 24805,
-              "users": [
-                {
-                  "id": "7150c321-206b-48f8-a037-ea6daba433a4",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "xhttpSettings": {
-            "path": "/x",
-            "mode": "packet-up",
-            "extra": {
-              "xPaddingHeader": "X-Request-Token",
-              "xPaddingKey": "auth",
-              "xPaddingMethod": "tokenish",
-              "xPaddingObfsMode": true,
-              "xPaddingPlacement": "header",
-              "xmux": {
-                "cMaxReuseTimes": "300-400",
-                "hKeepAlivePeriod": 15,
-                "hMaxRequestTimes": "600-900",
-                "hMaxReusableSecs": "1800-3000",
-                "maxConnections": 3
-              }
-            }
-          },
-          "realitySettings": {
-            "serverName": "manitu.de",
-            "fingerprint": "firefox",
-            "publicKey": "UtW9-8Qiu1WuAyEtU1fi03ACTTxKRGuNPzX4jUq7WRs",
-            "shortId": "81d75a75bd101798",
-            "spiderX": ""
-          }
-        },
         "tag": "proxy-3"
       },
       {
@@ -616,108 +599,30 @@
         "settings": {
           "vnext": [
             {
-              "address": "us-40-lte.snowdnvpno4.com",
+              "address": "api.ashfieldatlas.top",
               "port": 443,
               "users": [
                 {
-                  "id": "fd3b2c72-4d47-4d3d-a35b-0402bfb54178",
-                  "encryption": "none"
+                  "id": "e3479100-6bd4-4942-bb66-44b131649199",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/storage/bucket/v2/upload/",
-            "host": "us-40-lte.snowdnvpno4.com",
-            "mode": "packet-up",
-            "extra": {
-              "xPaddingKey": "_dc",
-              "uplinkDataKey": "X-Data",
-              "xPaddingBytes": "100-1000",
-              "xPaddingHeader": "X-Cache",
-              "xPaddingMethod": "tokenish",
-              "uplinkChunkSize": "1024-2048",
-              "uplinkHTTPMethod": "GET",
-              "xPaddingObfsMode": true,
-              "xPaddingPlacement": "queryInHeader",
-              "scMaxEachPostBytes": 4096,
-              "uplinkDataPlacement": "header"
-            }
-          },
-          "tlsSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "api.ashfieldatlas.top",
             "fingerprint": "firefox",
-            "serverName": "us-40-lte.snowdnvpno4.com",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8",
+            "spiderX": ""
           }
         },
         "tag": "proxy-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "48.102.216.4",
-              "port": 443,
-              "users": [
-                {
-                  "id": "ec5c05ae-0d9a-48e8-85eb-b32a428e967d",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "bb1.qwesoewd.com",
-            "fingerprint": "firefox",
-            "publicKey": "pQygG8V4Wm6NNB0tFhRRzOk44hwVTxbJchWg4fSDMX4",
-            "shortId": "43ca",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "155.212.145.107",
-              "port": 28565,
-              "users": [
-                {
-                  "id": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "kz.chick-team.ru",
-            "fingerprint": "firefox",
-            "publicKey": "93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM",
-            "shortId": "f9f1d5f7fa9ce307",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-6"
       },
       {
         "tag": "direct",
