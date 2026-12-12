@@ -529,6 +529,96 @@
         "tag": "proxy-1"
       },
       {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "136.234.179.121",
+              "port": 443,
+              "users": [
+                {
+                  "id": "dcfea4d8-ba1b-42b3-974f-431e5baee237",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "nordway.superbuba.top",
+            "fingerprint": "firefox",
+            "publicKey": "aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q",
+            "shortId": "4fa44664f6a566d3",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-2"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "31.76.6.6",
+              "port": 8443,
+              "users": [
+                {
+                  "id": "e8469823-d77b-40b0-987c-1056795bf925",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/stream",
+            "mode": "stream-one"
+          },
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "ed-ru3.dotinfo.cfd"
+          }
+        },
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "185.86.147.241",
+              "port": 443,
+              "users": [
+                {
+                  "id": "8803bb93-2e67-4e1f-b28b-1ae05a33d0c7",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "cindercore.dev",
+            "fingerprint": "firefox",
+            "publicKey": "1V__35VyFTXeyxkk0_IyLXJxDPv7KeRs44Nr1_SLZ18",
+            "shortId": "59eee550a1014198",
+            "spiderX": "/"
+          }
+        },
+        "tag": "proxy-4"
+      },
+      {
         "tag": "direct",
         "protocol": "freedom"
       },
