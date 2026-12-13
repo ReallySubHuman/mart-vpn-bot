@@ -507,11 +507,174 @@
         "settings": {
           "vnext": [
             {
-              "address": "s6.yastatic.sbs",
-              "port": 8443,
+              "address": "81.163.22.114",
+              "port": 443,
               "users": [
                 {
-                  "id": "51c2a578-0e07-4862-82c9-1428e317b132",
+                  "id": "00000000-0000-0001-0000-000000000000",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
+          }
+        },
+        "tag": "proxy-1"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "tryacdn.tendvps.ru",
+              "port": 443,
+              "users": [
+                {
+                  "id": "ca37f3f6-3404-4ed0-b4ff-11c151599093",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/files/scr/src.ts",
+            "host": "tryacdn.tendvps.ru",
+            "mode": "packet-up",
+            "extra": {
+              "xmux": {
+                "cMaxLifetimeMs": 300000,
+                "cMaxReuseTimes": 500,
+                "maxConcurrency": "1-4"
+              },
+              "seqKey": "x-line-num",
+              "headers": {
+                "Accept": "*/*",
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36",
+                "Sec-Fetch-Dest": "empty",
+                "Sec-Fetch-Mode": "cors",
+                "Sec-Fetch-Site": "same-origin",
+                "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+              },
+              "sessionKey": "X-Trace-Id",
+              "noSSEHeader": false,
+              "xPaddingKey": "cb",
+              "noGRPCHeader": true,
+              "seqPlacement": "query",
+              "sessionIDKey": "X-Trace-Id",
+              "uplinkDataKey": "X-Data",
+              "xPaddingBytes": "8-32",
+              "sessionIDTable": "Base62",
+              "xPaddingHeader": "X-Client-Info",
+              "xPaddingMethod": "tokenish",
+              "sessionIDLength": "16-32",
+              "uplinkChunkSize": "3000-4000",
+              "sessionPlacement": "header",
+              "uplinkHTTPMethod": "GET",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "header",
+              "scMaxBufferedPosts": 60,
+              "scMaxEachPostBytes": 32768,
+              "sessionIDPlacement": "header",
+              "uplinkDataPlacement": "header",
+              "scMinPostsIntervalMs": 10,
+              "serverMaxHeaderBytes": 65536
+            }
+          },
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "tryacdn.tendvps.ru"
+          }
+        },
+        "tag": "proxy-2"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cdn20.sharfvpn.top",
+              "port": 443,
+              "users": [
+                {
+                  "id": "e71cb386-9327-4ce9-8fa8-f39b1ef10a43",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "xhttpSettings": {
+            "path": "/api/v4/media/session/poll",
+            "host": "cdn20.sharfvpn.top",
+            "mode": "packet-up",
+            "extra": {
+              "xmux": {
+                "cMaxReuseTimes": "128-256",
+                "maxConcurrency": "8-16",
+                "maxConnections": 0,
+                "hKeepAlivePeriod": 30,
+                "hMaxRequestTimes": "600-1000",
+                "hMaxReusableSecs": "1800-3600"
+              },
+              "seqKey": "offset",
+              "headers": {
+                "Accept": "application/vnd.api+json, application/json, text/plain, */*",
+                "Pragma": "no-cache",
+                "Cache-Control": "no-cache",
+                "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
+              },
+              "sessionKey": "media_sid",
+              "xPaddingKey": "q",
+              "seqPlacement": "query",
+              "uplinkDataKey": "X-Playback-Token",
+              "xPaddingBytes": "48-320",
+              "xPaddingMethod": "tokenish",
+              "sessionPlacement": "path",
+              "uplinkHTTPMethod": "GET",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "query",
+              "scMaxBufferedPosts": 64,
+              "scMaxEachPostBytes": "1536-6144",
+              "uplinkDataPlacement": "header",
+              "scMinPostsIntervalMs": "10-30",
+              "serverMaxHeaderBytes": 32768
+            }
+          },
+          "tlsSettings": {
+            "fingerprint": "qq",
+            "serverName": "cdn20.sharfvpn.top",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          }
+        },
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "188.225.83.159",
+              "port": 443,
+              "users": [
+                {
+                  "id": "29701d12-293d-4223-aa7c-e17f33711de0",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -523,14 +686,44 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "s6.chick-chirik.com",
+            "serverName": "vk.ru",
             "fingerprint": "firefox",
-            "publicKey": "x4zdsxwfI9DpYK90CIBLJCr1EL3dOOPioZG1leNpEU8",
-            "shortId": "3e509156dbc29b82",
+            "publicKey": "jdjAw_VMhDl-3oPfujtfvo3wq9WR90IYfBQ81fzMDxg",
+            "shortId": "f5a54b6e41138c9d",
             "spiderX": ""
           }
         },
-        "tag": "proxy-1"
+        "tag": "proxy-4"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "tb2.whitesweet.online",
+              "port": 443,
+              "users": [
+                {
+                  "id": "bd59e5e0-8898-496f-a509-957011af0ad6",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "tb2.whitesweet.online",
+            "fingerprint": "firefox",
+            "publicKey": "yT2_q9WZn8gUlshPfTF5s9JXBkDMPCaR8Uj2-2Du2h0",
+            "shortId": "",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-5"
       },
       {
         "tag": "direct",
