@@ -507,11 +507,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "secret.victoriamet.net",
+              "address": "185.178.208.167",
               "port": 443,
               "users": [
                 {
-                  "id": "3e7a3ab5-34b7-4861-84a2-2590703818b0",
+                  "id": "053d6a04-54c3-4134-bf73-15487f5edf29",
                   "encryption": "none"
                 }
               ]
@@ -522,11 +522,11 @@
           "network": "ws",
           "security": "tls",
           "wsSettings": {
-            "path": "/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da"
+            "path": "/api/v2/transform"
           },
           "tlsSettings": {
-            "fingerprint": "edge",
-            "serverName": "secret.victoriamet.net",
+            "fingerprint": "firefox",
+            "serverName": "vizoai.art",
             "alpn": [
               "http/1.1"
             ]
@@ -597,102 +597,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "ru-nltw1.wemakecode.ru",
-              "port": 443,
-              "users": [
-                {
-                  "id": "8b068a65-22c3-47bc-9adf-177cb7b96b8d",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/api/v2/nl-xhttp/",
-            "host": "ru-nltw1.wemakecode.ru",
-            "mode": "auto"
-          },
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "ru-nltw1.wemakecode.ru"
-          }
-        },
-        "tag": "proxy-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "journal14.pocketfern.top",
-              "port": 443,
-              "users": [
-                {
-                  "id": "7f7246a7-10f6-443e-8d2b-91a84403d257",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/api/editions/j14-de",
-            "headers": {
-              "Host": "journal14.pocketfern.top"
-            }
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "journal14.pocketfern.top",
-            "alpn": [
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "185.86.147.77",
-              "port": 10091,
-              "users": [
-                {
-                  "id": "21894bc7-b770-4bf3-a96c-4278109392e6",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "185.86.147.77",
-            "fingerprint": "firefox",
-            "publicKey": "fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg",
-            "shortId": "abcd",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "200.165.234.74",
               "port": 8451,
               "users": [
@@ -716,7 +620,37 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-7"
+        "tag": "proxy-4"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "79.174.86.214",
+              "port": 443,
+              "users": [
+                {
+                  "id": "e37ae78b-9be8-4300-818d-173402a9366c",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "5post-gate.x5.ru",
+            "fingerprint": "random",
+            "publicKey": "BbjjRMPPIGkHRqx414sZ2rfyS7rsJ5lyu9uglc2bkQ0",
+            "shortId": "8a8efaaffa",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-5"
       },
       {
         "tag": "direct",
