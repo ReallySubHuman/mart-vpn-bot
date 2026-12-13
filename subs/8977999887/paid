@@ -507,150 +507,30 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.178.208.167",
-              "port": 443,
+              "address": "s6.yastatic.sbs",
+              "port": 8443,
               "users": [
                 {
-                  "id": "053d6a04-54c3-4134-bf73-15487f5edf29",
-                  "encryption": "none"
+                  "id": "51c2a578-0e07-4862-82c9-1428e317b132",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/api/v2/transform"
-          },
-          "tlsSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "s6.chick-chirik.com",
             "fingerprint": "firefox",
-            "serverName": "vizoai.art",
-            "alpn": [
-              "http/1.1"
-            ]
+            "publicKey": "x4zdsxwfI9DpYK90CIBLJCr1EL3dOOPioZG1leNpEU8",
+            "shortId": "3e509156dbc29b82",
+            "spiderX": ""
           }
         },
         "tag": "proxy-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "185.178.208.167",
-              "port": 443,
-              "users": [
-                {
-                  "id": "053d6a04-54c3-4134-bf73-15487f5edf29",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "api/v2/transform"
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "vizoai.art",
-            "alpn": [
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "81.163.22.114",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00000000-0000-0001-0000-000000000000",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
-          }
-        },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "200.165.234.74",
-              "port": 8451,
-              "users": [
-                {
-                  "id": "3b091901-a07f-408a-9cd8-f7d785b90f77",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "twitch.tv",
-            "fingerprint": "firefox",
-            "publicKey": "kB6YhYZbonyvtLdx3jwkzyNH9JrYhvCsdj8gcVVDHU4",
-            "shortId": "1bf9037908116e5e",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "79.174.86.214",
-              "port": 443,
-              "users": [
-                {
-                  "id": "e37ae78b-9be8-4300-818d-173402a9366c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "5post-gate.x5.ru",
-            "fingerprint": "random",
-            "publicKey": "BbjjRMPPIGkHRqx414sZ2rfyS7rsJ5lyu9uglc2bkQ0",
-            "shortId": "8a8efaaffa",
-            "spiderX": ""
-          }
-        },
-        "tag": "proxy-5"
       },
       {
         "tag": "direct",
