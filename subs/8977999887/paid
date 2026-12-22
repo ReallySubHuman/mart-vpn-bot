@@ -507,32 +507,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "81.163.22.114",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00000000-0000-0001-0000-000000000000",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "ios",
-            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
-          }
-        },
-        "tag": "proxy-1"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "5.178.85.33",
               "port": 443,
               "users": [
@@ -553,130 +527,49 @@
             "serverName": "vk.mensnewspaper.ru"
           }
         },
-        "tag": "proxy-2"
+        "tag": "proxy-1"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "91.132.190.191",
-              "port": 443,
+              "address": "r8.pythonmakemigreat.wiki",
+              "port": 8443,
               "users": [
                 {
-                  "id": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "f8d52ece-fad4-478d-875d-df6eed3befa7",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "xhttp",
           "security": "reality",
+          "xhttpSettings": {
+            "path": "/",
+            "mode": "packet-up",
+            "extra": {
+              "xPaddingBytes": "100-500",
+              "scMaxEachPostBytes": "500000-1000000",
+              "scMinPostsIntervalMs": "20-40",
+              "scMaxBufferedPosts": 10,
+              "xmux": {
+                "maxConnections": "3"
+              }
+            }
+          },
           "realitySettings": {
-            "serverName": "www.wildberries.ru",
+            "serverName": "cdn.study.golangwikito.cfd",
             "fingerprint": "firefox",
-            "publicKey": "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs",
-            "shortId": "793396d68d218397",
+            "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
+            "shortId": "",
             "spiderX": ""
           }
         },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "cdn.playremote.stream",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00000000-0000-0001-0000-000000000000",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/session-ws",
-            "headers": {
-              "Host": "cdn.playremote.stream"
-            }
-          },
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "cdn.playremote.stream"
-          }
-        },
-        "tag": "proxy-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "185.189.195.19",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00000000-0000-0001-0000-000000000000",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "ktbglppbcjbtwbwidu.fcloudservices.site"
-          }
-        },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "cdn.playremote.stream",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00000000-0000-0001-0000-000000000000",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "wsSettings": {
-            "path": "/session-ws",
-            "headers": {
-              "Host": "cdn.playremote.stream"
-            }
-          },
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "cdn.playremote.stream",
-            "alpn": [
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-6"
+        "tag": "proxy-2"
       },
       {
         "protocol": "vless",
@@ -699,7 +592,7 @@
           "security": "reality",
           "grpcSettings": {
             "serviceName": "google.storage.v2.Storage",
-            "multiMode": true
+            "multiMode": false
           },
           "realitySettings": {
             "serverName": "api-24.maxcdn.cx",
@@ -709,7 +602,63 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-7"
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "81.163.22.114",
+              "port": 443,
+              "users": [
+                {
+                  "id": "00000000-0000-0001-0000-000000000000",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "ios",
+            "serverName": "oecxdhvdfbmwptoldi.fcloudservices.lat"
+          }
+        },
+        "tag": "proxy-4"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "157.22.192.234",
+              "port": 443,
+              "users": [
+                {
+                  "id": "d96d4e3a-a2ff-4f63-979e-632b79d16fcb",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.lamoda.ru",
+            "fingerprint": "firefox",
+            "publicKey": "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg",
+            "shortId": "14b06766e0c1d3b2",
+            "spiderX": ""
+          }
+        },
+        "tag": "proxy-5"
       },
       {
         "protocol": "vless",
@@ -743,115 +692,7 @@
             "spiderX": ""
           }
         },
-        "tag": "proxy-8"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "188.72.112.1",
-              "port": 443,
-              "users": [
-                {
-                  "id": "36ba577e-3d9b-4c32-b2fe-59b1d99299bf",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/media/hls/segm/ru/native.m3u8/",
-            "host": "st2.ourcdn.space",
-            "mode": "packet-up",
-            "extra": {
-              "xPaddingBytes": "100-200",
-              "scMaxEachPostBytes": "4096-16384",
-              "scMinPostsIntervalMs": "1-8",
-              "noGRPCHeader": true,
-              "uplinkDataPlacement": "header",
-              "uplinkDataKey": "X-Playback-Token",
-              "uplinkHTTPMethod": "GET",
-              "seqPlacement": "query",
-              "seqKey": "offset",
-              "xPaddingObfsMode": true,
-              "xPaddingKey": "hash",
-              "xPaddingHeader": "Forwarded",
-              "xPaddingPlacement": "query",
-              "xPaddingMethod": "tokenish",
-              "sessionIDPlacement": "query",
-              "sessionIDKey": "sid",
-              "xmux": {
-                "maxConcurrency": "16-32",
-                "maxConnections": "0",
-                "cMaxReuseTimes": "64-128",
-                "hMaxRequestTimes": "600-900",
-                "hMaxReusableSecs": "180-300",
-                "keepAlivePeriod": 15
-              }
-            }
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "st2.ourcdn.space",
-            "alpn": [
-              "h2"
-            ]
-          }
-        },
-        "tag": "proxy-9"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "cdngeya.chay.pro",
-              "port": 443,
-              "users": [
-                {
-                  "id": "5095ba08-c0f6-4d16-9b5f-cf779988c582",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "xhttpSettings": {
-            "path": "/api/uploadFile/",
-            "host": "cdngeya.chay.pro",
-            "mode": "packet-up",
-            "extra": {
-              "xmux": {
-                "cMaxLifetimeMs": 300000,
-                "cMaxReuseTimes": 100,
-                "maxConcurrency": "16-32",
-                "maxConnections": 0,
-                "hKeepAlivePeriod": 30
-              },
-              "uplinkDataKey": "X-Payload",
-              "uplinkHTTPMethod": "GET",
-              "scMaxEachPostBytes": 4096,
-              "uplinkDataPlacement": "header"
-            }
-          },
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "cdngeya.chay.pro",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          }
-        },
-        "tag": "proxy-10"
+        "tag": "proxy-6"
       },
       {
         "tag": "direct",
