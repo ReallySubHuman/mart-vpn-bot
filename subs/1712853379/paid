@@ -713,11 +713,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.130.115.122",
+              "address": "45.88.182.244",
               "port": 443,
               "users": [
                 {
-                  "id": "cacf23fd-33ba-47f7-ad31-15dfd6d64ae7",
+                  "id": "f8d52ece-fad4-478d-875d-df6eed3befa7",
                   "encryption": "none"
                 }
               ]
@@ -725,14 +725,49 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "ru.reddotcorp.org"
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/",
+            "mode": "packet-up",
+            "extra": {
+              "scMaxBufferedPosts": 10,
+              "scMaxEachPostBytes": "500000-1000000",
+              "scMinPostsIntervalMs": "20-40",
+              "xPaddingBytes": "100-500",
+              "xmux": {
+                "maxConnections": "3"
+              }
+            }
+          },
+          "realitySettings": {
+            "serverName": "cdn.study.golangwikito.cfd",
+            "fingerprint": "ios",
+            "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
+            "shortId": "",
+            "spiderX": ""
           }
         },
         "tag": "proxy-1"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "address": "5.178.85.33",
+          "port": 443,
+          "id": "17213fe7-767f-40ad-8012-71721994ecd3",
+          "encryption": "none",
+          "flow": "xtls-rprx-vision"
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vk.mensnewspaper.ru",
+            "fingerprint": "ios"
+          }
+        },
+        "tag": "proxy-2"
       },
       {
         "protocol": "vless",
@@ -767,7 +802,33 @@
             ]
           }
         },
-        "tag": "proxy-2"
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "ru.puflino.com",
+              "port": 443,
+              "users": [
+                {
+                  "id": "23692a81-6732-4a36-ba57-1dac59250096",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "firefox",
+            "serverName": "ru.reddotcorp.org"
+          }
+        },
+        "tag": "proxy-4"
       },
       {
         "protocol": "vless",
@@ -789,7 +850,7 @@
             "spiderX": "/"
           }
         },
-        "tag": "proxy-3"
+        "tag": "proxy-5"
       },
       {
         "tag": "direct",
