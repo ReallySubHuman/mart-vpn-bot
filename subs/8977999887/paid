@@ -523,6 +523,102 @@
         }
       },
       {
+        "tag": "proxy-16",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "2cd024t.pl10.velloran.shop",
+              "port": 443,
+              "users": [
+                {
+                  "id": "c424a369-1664-4532-9597-b6d04a08605f",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "2cd024t.pl10.velloran.shop",
+            "fingerprint": "firefox",
+            "publicKey": "m2Ltr4z3Pg8U8dOMtpw6srKDVpmR3fqQVVqrNdnBzgY",
+            "shortId": "5de3aac657869da9",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "proxy-17",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "9da0e5g.pl10.velloran.shop",
+              "port": 443,
+              "users": [
+                {
+                  "id": "c424a369-1664-4532-9597-b6d04a08605f",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "grpcSettings": {
+            "serviceName": "0a40fc2d3500",
+            "multiMode": false
+          },
+          "realitySettings": {
+            "serverName": "9da0e5g.pl10.velloran.shop",
+            "fingerprint": "firefox",
+            "publicKey": "fOxrxlHVZK66CQHN1YiYgHINpzs0doO6ZeQLfzXrhkI",
+            "shortId": "a103d9cb46cafb7b",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "proxy-18",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "26ce34x.pl10.velloran.shop",
+              "port": 443,
+              "users": [
+                {
+                  "id": "c424a369-1664-4532-9597-b6d04a08605f",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/f227deddb0b1",
+            "mode": "auto"
+          },
+          "realitySettings": {
+            "serverName": "26ce34x.pl10.velloran.shop",
+            "fingerprint": "firefox",
+            "publicKey": "p9KazigALKLOmTHNBg9hfEo3bUkjYQbZWKwqrGYHbGU",
+            "shortId": "8397d35aee48d9d7",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
         "tag": "direct",
         "protocol": "freedom"
       },
@@ -1811,6 +1907,372 @@
             "fingerprint": "firefox",
             "publicKey": "3gbp39xvxAKtmFp-I1BV9aV8HRbYyx4BSWfWU0r34VE",
             "shortId": "ac6ab3e1f741cc05",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "balancers": [
+        {
+          "tag": "balancer",
+          "selector": [
+            "proxy-"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "fallbackTag": "proxy-1"
+        }
+      ],
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "balancerTag": "balancer"
+        }
+      ]
+    },
+    "observatory": {
+      "subjectSelector": [
+        "proxy-"
+      ],
+      "probeUrl": "https://www.gstatic.com/generate_204",
+      "probeInterval": "1m",
+      "enableConcurrency": true
+    }
+  },
+  {
+    "remarks": "🇸🇴 Игровой • 5 Гбит/с",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ]
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true,
+          "userLevel": 8
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "routeOnly": true
+        }
+      },
+      {
+        "tag": "http",
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {
+          "userLevel": 8
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy-1",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "2cd024t.pl10.velloran.shop",
+              "port": 443,
+              "users": [
+                {
+                  "id": "c424a369-1664-4532-9597-b6d04a08605f",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "2cd024t.pl10.velloran.shop",
+            "fingerprint": "firefox",
+            "publicKey": "m2Ltr4z3Pg8U8dOMtpw6srKDVpmR3fqQVVqrNdnBzgY",
+            "shortId": "5de3aac657869da9",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "balancers": [
+        {
+          "tag": "balancer",
+          "selector": [
+            "proxy-"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "fallbackTag": "proxy-1"
+        }
+      ],
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "balancerTag": "balancer"
+        }
+      ]
+    },
+    "observatory": {
+      "subjectSelector": [
+        "proxy-"
+      ],
+      "probeUrl": "https://www.gstatic.com/generate_204",
+      "probeInterval": "1m",
+      "enableConcurrency": true
+    }
+  },
+  {
+    "remarks": "🇸🇴 Игровой • 2 Гбит/с",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ]
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true,
+          "userLevel": 8
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "routeOnly": true
+        }
+      },
+      {
+        "tag": "http",
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {
+          "userLevel": 8
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy-1",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "9da0e5g.pl10.velloran.shop",
+              "port": 443,
+              "users": [
+                {
+                  "id": "c424a369-1664-4532-9597-b6d04a08605f",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "grpcSettings": {
+            "serviceName": "0a40fc2d3500",
+            "multiMode": false
+          },
+          "realitySettings": {
+            "serverName": "9da0e5g.pl10.velloran.shop",
+            "fingerprint": "firefox",
+            "publicKey": "fOxrxlHVZK66CQHN1YiYgHINpzs0doO6ZeQLfzXrhkI",
+            "shortId": "a103d9cb46cafb7b",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "balancers": [
+        {
+          "tag": "balancer",
+          "selector": [
+            "proxy-"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "fallbackTag": "proxy-1"
+        }
+      ],
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "balancerTag": "balancer"
+        }
+      ]
+    },
+    "observatory": {
+      "subjectSelector": [
+        "proxy-"
+      ],
+      "probeUrl": "https://www.gstatic.com/generate_204",
+      "probeInterval": "1m",
+      "enableConcurrency": true
+    }
+  },
+  {
+    "remarks": "🇸🇴 Игровой • 1 Гбит/с",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ]
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true,
+          "userLevel": 8
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "routeOnly": true
+        }
+      },
+      {
+        "tag": "http",
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "settings": {
+          "userLevel": 8
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy-1",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "26ce34x.pl10.velloran.shop",
+              "port": 443,
+              "users": [
+                {
+                  "id": "c424a369-1664-4532-9597-b6d04a08605f",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "xhttpSettings": {
+            "path": "/f227deddb0b1",
+            "mode": "auto"
+          },
+          "realitySettings": {
+            "serverName": "26ce34x.pl10.velloran.shop",
+            "fingerprint": "firefox",
+            "publicKey": "p9KazigALKLOmTHNBg9hfEo3bUkjYQbZWKwqrGYHbGU",
+            "shortId": "8397d35aee48d9d7",
             "spiderX": "/"
           }
         }
